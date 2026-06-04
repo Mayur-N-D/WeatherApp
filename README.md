@@ -33,20 +33,20 @@ A responsive and user-friendly Weather Application built using React.js that fet
 
 ## 📂 Project Structure
 
-- WeatherApp/
-- │── public/              
-- │── src/
-- │   ├── assets/          
-- │   ├── components/
-- │   │   ├── Weather.jsx      
-- │   │   ├── Weather.css      
-- │   ├── App.jsx          
-- │   ├── main.jsx         
-- │   ├── App.css
-- │   ├── index.css
-- │── index.html
-- │── package.json
-- │── vite.config.js
+    WeatherApp/
+    │── public/              
+    │── src/
+    │   ├── assets/          
+    │   ├── components/
+    │   │   ├── Weather.jsx      
+    │   │   ├── Weather.css      
+    │   ├── App.jsx          
+    │   ├── main.jsx         
+    │   ├── App.css
+    │   ├── index.css
+    │── index.html
+    │── package.json
+    │── vite.config.js
 
 ---
 
